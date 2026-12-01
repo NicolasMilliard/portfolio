@@ -6,6 +6,7 @@ import { Connect } from "./Connect";
 import { Footer } from "./Footer";
 import { Introduction } from "./Introduction";
 import { Projects } from "./Projects";
+import { Skills } from "./Skills";
 import { Writing } from "./Writing";
 
 import "../styles/home.css";
@@ -19,6 +20,7 @@ export function HomePage() {
       <main id="main-content" className="home-main">
         <FallingLeaves count={48} />
         <Introduction />
+        <Skills />
         <Writing />
         <Projects />
         <Connect />

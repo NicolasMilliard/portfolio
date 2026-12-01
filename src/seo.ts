@@ -94,7 +94,7 @@ const author = {
 };
 
 const homeDescription =
-  "Portfolio of Nicolas Milliard, a Senior Frontend Engineer focused on frontend architecture, design systems, performance, and reliable user experiences.";
+  "Portfolio of Nicolas Milliard, a Senior Full Stack Engineer building accessible interfaces, APIs and the infrastructure that runs them.";
 
 export const homeSeo: SeoPage = {
   title: `${profile.name} — ${profile.title}`,

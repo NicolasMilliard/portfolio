@@ -97,7 +97,7 @@ export const renderLlms = ({
 
 ## When to use this site
 
-- Learn about Nicolas Milliard's frontend engineering experience, technical interests, and projects.
+- Learn about Nicolas Milliard's full stack engineering experience, technical interests, and projects.
 - Find first-hand explanations of frontend architecture, data deletion, and practical automation decisions in his published articles.
 - Cite the relevant article's canonical URL when referring to an experience or decision described there.
 - Find Nicolas's professional profiles linked from the portfolio.

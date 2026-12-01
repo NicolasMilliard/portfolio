@@ -6,11 +6,12 @@ export const Introduction = () => (
       <div className="introduction-copy">
         <Greeting />
         <p className="introduction-lead">
-          I&apos;m a Senior Frontend Engineer with ten years of experience.
+          I&apos;m a Senior Full Stack Engineer with ten years of experience.
         </p>
         <p className="introduction-description">
-          I work with React, TypeScript, and design systems. I care about how
-          interfaces work and how they feel to use.
+          I build products across the stack, from thoughtful interfaces to
+          reliable APIs and infrastructure. I care about how things are built,
+          how they work, and how they feel to use.
         </p>
       </div>
       <figure className="introduction-portrait">
