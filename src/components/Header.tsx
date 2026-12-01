@@ -6,6 +6,7 @@ import { DrawnBox } from "./ui/DrawnBox";
 import "../styles/header.css";
 
 const navigation = [
+  { label: "Skills", hash: "skills" },
   { label: "Writing", hash: "writing" },
   { label: "Projects", hash: "projects" },
   { label: "Say hello", hash: "connect" },

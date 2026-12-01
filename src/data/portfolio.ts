@@ -17,10 +17,10 @@ export interface SocialLink {
 
 export const profile = {
   name: "Nicolas Milliard",
-  title: "Senior Frontend Engineer",
+  title: "Senior Full Stack Engineer",
   about: [
-    "I've spent the last ten years building interfaces and the frontend foundations behind them. I work with React, TypeScript, and design systems to make complex products easier to use and maintain.",
-    "I care about how an interface feels to use, how well it performs, and how easy it is for the next person to work on.",
+    "I'm a software engineer with ten years of experience and deep expertise in frontend engineering.",
+    "I build products end to end, from user interfaces and frontend architecture to backend services, databases, and infrastructure.",
   ],
 } satisfies Profile;
 

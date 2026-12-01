@@ -149,6 +149,71 @@
   line-height: 1.7;
 }
 
+.skills-spread {
+  position: relative;
+  padding: clamp(1.25rem, 4vw, 3rem);
+  border: 1px solid var(--border-subtle);
+  border-radius: 2px 6px 5px 3px;
+  background-color: var(--paper-light);
+  background-image:
+    linear-gradient(var(--surface-subtle) 1px, transparent 1px),
+    linear-gradient(90deg, var(--surface-subtle) 1px, transparent 1px);
+  background-size: 1.25rem 1.25rem;
+  box-shadow: var(--shadow-paper);
+}
+
+.skills-spread::before {
+  position: absolute;
+  content: "";
+  top: -0.55rem;
+  left: 8%;
+  width: 4.5rem;
+  height: 1.2rem;
+  background: var(--tape-paper);
+  clip-path: var(--tape-edge);
+  transform: rotate(-5deg);
+}
+
+.home-page .skills-spread h2 {
+  margin-bottom: clamp(1.5rem, 4vw, 2.5rem);
+}
+
+.skill-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+  gap: 2rem clamp(2rem, 6vw, 5rem);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.skill-heading {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.skill-heading img {
+  flex: none;
+  width: 3.5rem;
+  height: 3.5rem;
+  object-fit: contain;
+}
+
+.skill-heading h3 {
+  margin: 0;
+  font: 500 1.7rem/1.15 var(--font-handwritten);
+  color: var(--ink-blue);
+}
+
+.skill-list .skill-tools {
+  margin-top: 0.65rem;
+  color: var(--foreground-soft);
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
 .home-page .writing-list {
   display: flex;
   flex-direction: column;
