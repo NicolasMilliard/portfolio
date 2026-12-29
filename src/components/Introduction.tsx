@@ -6,7 +6,7 @@ export const Introduction = () => (
       <div className="introduction-copy">
         <Greeting />
         <p className="introduction-lead">
-          I&apos;m a Senior Full Stack Engineer with ten years of experience.
+          I&apos;m a Senior Software Engineer with ten years of experience.
         </p>
         <p className="introduction-description">
           I build products across the stack, from thoughtful interfaces to

@@ -17,7 +17,7 @@ export interface SocialLink {
 
 export const profile = {
   name: "Nicolas Milliard",
-  title: "Senior Full Stack Engineer",
+  title: "Senior Software Engineer",
   about: [
     "I'm a software engineer with ten years of experience and deep expertise in frontend engineering.",
     "I build products end to end, from user interfaces and frontend architecture to backend services, databases, and infrastructure.",
@@ -33,7 +33,7 @@ export const projects = [
   {
     title: "YouTube Essentials",
     description: "Browser extension for customizing the YouTube interface.",
-    link: "https://github.com/NicolasMilliard/youtube-essentials",
+    link: "https://youtube-essentials.milliard.dev/",
   },
   {
     title: "3bio",

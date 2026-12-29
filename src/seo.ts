@@ -94,7 +94,7 @@ const author = {
 };
 
 const homeDescription =
-  "Portfolio of Nicolas Milliard, a Senior Full Stack Engineer building accessible interfaces, APIs and the infrastructure that runs them.";
+  "Portfolio of Nicolas Milliard, a Senior Software Engineer building accessible interfaces, APIs and the infrastructure that runs them.";
 
 export const homeSeo: SeoPage = {
   title: `${profile.name} — ${profile.title}`,
